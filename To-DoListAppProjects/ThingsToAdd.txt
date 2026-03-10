@@ -1,0 +1,9 @@
+
+
+1) Add In The "Find Task" Form Thing Which Define The Status Of The Task (Imp: red , Pending: Yellow , Completed: Green)
+
+                                    ABOUT TASKS...
+
+1) Delete , Find More Info And Update Task From The Context Menu Strip Only
+2) When Add Priority Use The ComboBox...
+3) When Adding SubTask Check For The Task Id If The Id Is Not In System Tell Him You Cant Add Sub Task...

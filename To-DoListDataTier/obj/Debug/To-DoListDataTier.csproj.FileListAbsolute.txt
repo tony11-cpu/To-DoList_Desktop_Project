@@ -1,0 +1,12 @@
+C:\Users\Tonyg\source\repos\To-DoListDataTier\bin\Debug\To-DoListDataTier.dll
+C:\Users\Tonyg\source\repos\To-DoListDataTier\bin\Debug\To-DoListDataTier.pdb
+C:\Users\Tonyg\source\repos\To-DoListDataTier\obj\Debug\To-DoListDataTier.csproj.AssemblyReference.cache
+C:\Users\Tonyg\source\repos\To-DoListDataTier\obj\Debug\To-DoListDataTier.csproj.CoreCompileInputs.cache
+C:\Users\Tonyg\source\repos\To-DoListDataTier\obj\Debug\To-DoListDataTier.dll
+C:\Users\Tonyg\source\repos\To-DoListDataTier\obj\Debug\To-DoListDataTier.pdb
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListDataTier\bin\Debug\To-DoListDataTier.dll
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListDataTier\bin\Debug\To-DoListDataTier.pdb
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListDataTier\obj\Debug\To-DoListDataTier.csproj.AssemblyReference.cache
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListDataTier\obj\Debug\To-DoListDataTier.csproj.CoreCompileInputs.cache
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListDataTier\obj\Debug\To-DoListDataTier.dll
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListDataTier\obj\Debug\To-DoListDataTier.pdb
