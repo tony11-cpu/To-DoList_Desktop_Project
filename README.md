@@ -26,8 +26,11 @@
 
 ## Database Setup
 
-1. Open **SSMS** and run the provided `database.sql` script
-2. Update the connection string in the project to match your SQL Server instance
+1. Open **SSMS**
+2. Right-click **Databases** → **Restore Database...**
+3. Choose **Device**, click `...`, and select the provided `ToDoListDB` backup file
+4. Click **OK** to restore
+5. Update the connection string in the project to match your SQL Server instance
 
 ---
 
