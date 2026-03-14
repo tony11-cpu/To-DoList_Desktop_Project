@@ -33,9 +33,3 @@
 5. Update the connection string in the project to match your SQL Server instance
 
 ---
-
-## How to Run
-
-1. Clone the repo and open the `.sln` in Visual Studio
-2. Set up the database (see above)
-3. Build and run (`F5`)
