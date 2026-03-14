@@ -7,11 +7,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "To-DoListDataTier", "..\To-
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "To-DoListBusinessTier", "..\To-DoListBusinessTier\To-DoListBusinessTier.csproj", "{9F26F06F-B7A4-42CE-A49F-E3FD3CD166B3}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Things To Add", "Things To Add", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
-	ProjectSection(SolutionItems) = preProject
-		ThingsToAdd.txt = ThingsToAdd.txt
-	EndProjectSection
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "To-DoPeresentationTier", "To-DoPeresentationTier\To-DoPeresentationTier.csproj", "{D2B50B60-78B9-4198-9C4D-38CDDC5B12E8}"
 EndProject
 Global

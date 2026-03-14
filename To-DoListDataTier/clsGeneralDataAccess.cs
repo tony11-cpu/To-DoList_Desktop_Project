@@ -8,7 +8,7 @@ namespace To_DoListDataTier
 {
     internal static class clsGeneralDataAccess
     {
-        internal static string ConnectionString = "Server=.;Database=ToDoListDB;User Id=sa;Password=sa123456";
+        internal static string ConnectionString = "Server=.;Database=ToDoListDB;Trusted_Connection=True;";
 
     }
 }

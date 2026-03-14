@@ -16,3 +16,12 @@ C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListBusiness
 C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoLis.1437C01F.Up2Date
 C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoListBusinessTier.dll
 C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoListBusinessTier.pdb
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\bin\Debug\To-DoListBusinessTier.dll
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\bin\Debug\To-DoListBusinessTier.pdb
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\bin\Debug\To-DoListDataTier.dll
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\bin\Debug\To-DoListDataTier.pdb
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoListBusinessTier.csproj.AssemblyReference.cache
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoListBusinessTier.csproj.CoreCompileInputs.cache
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoLis.1437C01F.Up2Date
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoListBusinessTier.dll
+C:\Users\Tonyg\OneDrive\Desktop\Desktop Projects_LocalRebo\To-Do Project\To-DoListBusinessTier\obj\Debug\To-DoListBusinessTier.pdb
